@@ -21,9 +21,6 @@ int main() {
     int n;
     cin >> n;
 
-    vector<int> a(n);
-    cin >> a;  // read vector
-
     // your code here
 
     if (n == 1){
